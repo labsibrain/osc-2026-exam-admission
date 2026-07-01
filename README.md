@@ -40,17 +40,6 @@ Les calculs théoriques principaux sont les suivants :
 - tension crête : Vpeak = 9 × √2 ≈ 12.73 V,
 - tension continue théorique en sortie du pont après pertes de deux diodes : Vdc ≈ 12.73 - 2 × 0.7 ≈ 11.33 V.
 
-Pour l’ondulation, on utilise l’approximation suivante avec filtrage capacitif :
-
-$$\Delta V \approx \frac{I_{charge}}{2 f C}$$
-
-Avec une fréquence de redressement de 100 Hz (double alternance sur 50 Hz) et C = 470 µF, on obtient :
-
-$$\Delta V \approx \frac{I_{charge}}{0.094}$$
-
-Donc l’ondulation est directement liée au courant de charge. Plus le courant demandé est important, plus l’ondulation augmente.
-
-Cette partie a été traitée uniquement en simulation Proteus avec calculs associés, sans code Arduino dédié.
 
 ![Capture de l’exercice 3 – schéma Proteus](EXO%203%20(1).png)
 
